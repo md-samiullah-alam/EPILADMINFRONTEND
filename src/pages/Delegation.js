@@ -1331,7 +1331,7 @@ Thanks`
                 </option>
               ))}
 
-            <option value="all">All Assign</option>
+          {/*  <option value="all">All Assign</option> */}
           </select>
         </div>
       </div>
