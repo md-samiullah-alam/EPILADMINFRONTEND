@@ -159,3 +159,16 @@ export const updateAITime = (id, AITime) =>
 
 export const getAISheet = (params) =>
   axios.get("/worklist/admin/ai-sheet", { ...authHeader(), params });
+
+// ──── WHATSAPP GROUP ────
+export const getWhatsAppGroups = (params) =>
+  axios.get("/whatsapp-group/all", { ...authHeader(), params });
+
+export const createWhatsAppGroup = (payload) =>
+  axios.post("/whatsapp-group/create", payload, authHeader());
+
+export const bulkUploadWhatsAppGroups = (groups) =>
+  axios.post("/whatsapp-group/bulk-upload", { groups }, authHeader());
+
+export const deleteWhatsAppGroup = (rowNumber) =>
+  axios.delete(`/whatsapp-group/delete/${rowNumber}`, authHeader());
